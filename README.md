@@ -2,7 +2,7 @@
 
 The website of Alrick Grandison, independent technical consultant in software engineering and data engineering.
 
-Address: https://algodal.com (being connected)
+Address: https://rickodesea.github.io/Consulting/
 
 ## How it is built
 
@@ -24,8 +24,6 @@ Open `index.html` in a browser.
 ## Publish
 
 GitHub Pages serves the `main` branch from the root folder. Pushing to `main` updates the site, usually within a few minutes.
-
-If a `CNAME` file appears, GitHub added it for the custom domain. Keep it.
 
 This repository is public. Only website files belong here.
 
