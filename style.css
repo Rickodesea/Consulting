@@ -30,16 +30,26 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 .actions .alt{color:#fff}
 .hero small{display:block;margin-top:1.25rem;font-size:1rem;color:#b9c7d4}
 .lead{font-size:1.2rem;color:var(--ink);margin-top:1.25rem}
-.compare{display:grid;gap:1.25rem;margin:2.5rem 0}
-.compare>div{background:var(--mist);border-radius:.5rem;padding:clamp(1.25rem,3vw,2rem)}
-.flow{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;grid-template-columns:1fr 8rem 1fr 8rem 1fr;gap:1rem;align-items:center}
-.flow .box{text-wrap:balance;background:#fff;border:1px solid var(--line);border-radius:.4rem;padding:1.1rem;text-align:center;color:var(--ink);font-weight:600;line-height:1.4;height:100%;display:grid;place-items:center}
-.flow .step{color:var(--accent);font-size:.95rem;line-height:1.35;text-align:center}
-.flow .step::after{content:"→";display:block;font-size:1.5rem;line-height:1.2}
-.compare .after{background:var(--ink)}
-.compare .after h3{color:var(--accent-on-dark)}
-.after .flow .box{border-color:transparent}
-.after .flow .step{color:var(--accent-on-dark)}
+figure{margin:2.5rem 0;background:var(--mist);border-radius:.5rem;padding:clamp(1.25rem,3vw,2rem)}
+figure h3{font-size:1.3rem;margin-bottom:1.5rem}
+.chart{display:block;width:100%;height:auto;font-family:inherit}
+.chart.tall{display:none;max-width:24rem;margin-inline:auto}
+.chart text{text-anchor:middle;fill:var(--ink)}
+.chart .lane{text-anchor:start;font-size:17px;font-weight:600;fill:var(--accent)}
+.chart .label{font-size:17px;font-weight:600}
+.chart .label.src{font-size:16px;font-weight:400}
+.tall .label.src{font-size:15px}
+.chart .sub{font-size:16px}
+.chart .note{font-size:15px;fill:var(--accent)}
+.chart .node{fill:#fff;stroke:#b4c1cc;stroke-width:1.25}
+.chart .node.auto{fill:var(--ink);stroke:var(--ink)}
+.chart .label.auto{fill:var(--accent-on-dark);font-size:19px}
+.chart .sub.auto{fill:#fff}
+.wire{fill:none;stroke:var(--accent);stroke-width:2}
+.wire.loop{stroke-dasharray:6 5}
+.tip{fill:var(--accent)}
+.gap{fill:var(--mist)}
+.rule{stroke:var(--line);stroke-width:1.25}
 .signs{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 3rem;margin:2rem 0 3.5rem}
 .signs p,.steps p{margin:.35rem 0 0}
 .services{columns:2;column-gap:3rem;padding-left:1.2rem;margin:1.25rem 0 1.5rem}
@@ -57,11 +67,10 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 .contact dl{display:grid;grid-template-columns:auto 1fr;gap:.75rem 2rem;margin:2rem 0 0}
 .contact dt{color:#b9c7d4}.contact dd{margin:0;overflow-wrap:anywhere}
 footer{background:var(--ink);color:#b9c7d4;border-top:1px solid #33455c;padding:1.25rem 0;font-size:.95rem}
+@media(max-width:58rem){.chart.wide{display:none}.chart.tall{display:block}}
 @media(max-width:46rem){
  header{position:static}
  .signs,.steps,.about{grid-template-columns:1fr}
- .flow{grid-template-columns:1fr;gap:.6rem}
- .flow .step::after{content:"↓"}
  .services{columns:1}
  .about img{max-width:20rem}
  .contact dl{grid-template-columns:1fr;gap:.1rem}.contact dd{margin-bottom:.9rem}

@@ -44,28 +44,65 @@
     <h2>What technical debt looks like in a business</h2>
     <p class="lead">Technical debt is the built-up cost of outdated systems, quick fixes and workarounds. Each one made sense at the time. Together they make everyday work slower and every change harder.</p>
 
-    <div class="compare">
-      <div class="before">
-        <h3>A weekly report, by hand</h3>
-        <ol class="flow">
-          <li class="box">Three separate systems</li>
-          <li class="step">copied by hand</li>
-          <li class="box">A spreadsheet, checked line by line</li>
-          <li class="step">emailed by hand</li>
-          <li class="box">Weekly report</li>
-        </ol>
-      </div>
-      <div class="after">
-        <h3>The same report, automated</h3>
-        <ol class="flow">
-          <li class="box">Three separate systems</li>
-          <li class="step">collected automatically</li>
-          <li class="box">Automatic checks flag anything odd</li>
-          <li class="step">sent every Monday</li>
-          <li class="box">Weekly report</li>
-        </ol>
-      </div>
-    </div>
+    <figure>
+<h3>Making a weekly report</h3>
+<svg class="chart wide" viewBox="-1 0 1042 500" role="img" aria-label="A weekly report. By hand: numbers from sales, inventory and accounting are copied into a spreadsheet, mistakes are found and fixed, and the report is emailed, again every week. Automated: one automated step collects the numbers, checks them and builds the report, which arrives in your inbox every Monday.">
+<defs><marker id="tip-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="tip" d="M0 0 10 5 0 10z"/></marker></defs>
+<text class="lane" x="0" y="17">By hand</text>
+<rect class="node src" x="0" y="34" width="160" height="46" rx="7"/><text class="label src" x="80" y="63">Sales</text>
+<rect class="node src" x="0" y="96" width="160" height="46" rx="7"/><text class="label src" x="80" y="125">Inventory</text>
+<rect class="node src" x="0" y="158" width="160" height="46" rx="7"/><text class="label src" x="80" y="187">Accounting</text>
+<path class="wire " d="M160 57H196Q208 57 208 69V107Q208 119 220 119"/>
+<path class="wire " d="M160 181H196Q208 181 208 169V131Q208 119 220 119"/>
+<path class="wire " d="M160 119H262" marker-end="url(#tip-w)"/>
+<rect class="node " x="264" y="78" width="200" height="82" rx="7"/><text class="label " x="364" y="114">Copy into a</text><text class="label " x="364" y="136">spreadsheet</text>
+<rect class="node " x="552" y="78" width="200" height="82" rx="7"/><text class="label " x="652" y="114">Find and fix</text><text class="label " x="652" y="136">mistakes</text>
+<rect class="node " x="840" y="78" width="200" height="82" rx="7"/><text class="label " x="940" y="114">Email the</text><text class="label " x="940" y="136">report</text>
+<path class="wire " d="M464 119H550" marker-end="url(#tip-w)"/>
+<path class="wire " d="M752 119H838" marker-end="url(#tip-w)"/>
+<path class="wire loop" d="M940 160V198Q940 210 928 210H376Q364 210 364 198V162" marker-end="url(#tip-w)"/>
+<rect class="gap" x="574" y="197" width="156" height="26"/><text class="note" x="652" y="215">again every week</text>
+<path class="rule" d="M0 262H1040"/>
+<text class="lane" x="0" y="311">Automated</text>
+<rect class="node src" x="0" y="328" width="160" height="46" rx="7"/><text class="label src" x="80" y="357">Sales</text>
+<rect class="node src" x="0" y="390" width="160" height="46" rx="7"/><text class="label src" x="80" y="419">Inventory</text>
+<rect class="node src" x="0" y="452" width="160" height="46" rx="7"/><text class="label src" x="80" y="481">Accounting</text>
+<path class="wire " d="M160 351H196Q208 351 208 363V401Q208 413 220 413"/>
+<path class="wire " d="M160 475H196Q208 475 208 463V425Q208 413 220 413"/>
+<path class="wire " d="M160 413H262" marker-end="url(#tip-w)"/>
+<rect class="node auto" x="264" y="365" width="488" height="96" rx="7"/><text class="label auto" x="508" y="407">Automation</text><text class="sub auto" x="508" y="432">collects the numbers, checks them, builds the report</text>
+<path class="wire " d="M752 413H838" marker-end="url(#tip-w)"/>
+<rect class="node " x="840" y="372" width="200" height="82" rx="7"/><text class="label " x="940" y="408">Report in your inbox</text><text class="label " x="940" y="430">every Monday</text>
+</svg>
+<svg class="chart tall" viewBox="-1 0 314 748" role="img" aria-label="A weekly report. By hand: numbers from sales, inventory and accounting are copied into a spreadsheet, mistakes are found and fixed, and the report is emailed, again every week. Automated: one automated step collects the numbers, checks them and builds the report, which arrives in your inbox every Monday.">
+<defs><marker id="tip-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="tip" d="M0 0 10 5 0 10z"/></marker></defs>
+<text class="lane" x="0" y="17">By hand</text>
+<rect class="node src" x="0" y="34" width="96" height="44" rx="7"/><text class="label src" x="48" y="62">Sales</text>
+<rect class="node src" x="107" y="34" width="96" height="44" rx="7"/><text class="label src" x="155" y="62">Inventory</text>
+<rect class="node src" x="214" y="34" width="96" height="44" rx="7"/><text class="label src" x="262" y="62">Accounting</text>
+<path class="wire " d="M48 78V90Q48 102 60 102H143Q155 102 155 114"/>
+<path class="wire " d="M262 78V90Q262 102 250 102H167Q155 102 155 114"/>
+<path class="wire " d="M155 78V132" marker-end="url(#tip-t)"/>
+<rect class="node " x="45" y="134" width="220" height="52" rx="7"/><text class="label " x="155" y="166">Copy into a spreadsheet</text>
+<path class="wire " d="M155 186V218" marker-end="url(#tip-t)"/>
+<rect class="node " x="45" y="220" width="220" height="52" rx="7"/><text class="label " x="155" y="252">Find and fix mistakes</text>
+<path class="wire " d="M155 272V304" marker-end="url(#tip-t)"/>
+<rect class="node " x="45" y="306" width="220" height="52" rx="7"/><text class="label " x="155" y="338">Email the report</text>
+<path class="wire loop" d="M265 332H276Q288 332 288 320V172Q288 160 276 160H267" marker-end="url(#tip-t)"/>
+<text class="note" x="0" y="0" transform="translate(306 246) rotate(-90)">again every week</text>
+<path class="rule" d="M0 386H310"/>
+<text class="lane" x="0" y="431">Automated</text>
+<rect class="node src" x="0" y="448" width="96" height="44" rx="7"/><text class="label src" x="48" y="476">Sales</text>
+<rect class="node src" x="107" y="448" width="96" height="44" rx="7"/><text class="label src" x="155" y="476">Inventory</text>
+<rect class="node src" x="214" y="448" width="96" height="44" rx="7"/><text class="label src" x="262" y="476">Accounting</text>
+<path class="wire " d="M48 492V504Q48 516 60 516H143Q155 516 155 528"/>
+<path class="wire " d="M262 492V504Q262 516 250 516H167Q155 516 155 528"/>
+<path class="wire " d="M155 492V546" marker-end="url(#tip-t)"/>
+<rect class="node auto" x="15" y="548" width="280" height="92" rx="7"/><text class="label auto" x="155" y="588">Automation</text><text class="sub auto" x="155" y="613">collects, checks and builds</text>
+<path class="wire " d="M155 640V672" marker-end="url(#tip-t)"/>
+<rect class="node " x="45" y="674" width="220" height="72" rx="7"/><text class="label " x="155" y="705">Report in your inbox</text><text class="label " x="155" y="727">every Monday</text>
+</svg>
+    </figure>
 
     <div class="signs">
       <div><h3>Older systems that are hard to change</h3><p>The business depends on them, but updates are risky and few people know how they work.</p></div>
